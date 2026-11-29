@@ -356,6 +356,23 @@ rather than crashing.
 - **Dates:** `IupDatePick` guarantees a valid `YYYY-MM-DD` value;
   `parse_date()`/`date_valid_ymd()` double-check before storing.
 
+## Screenshots
+
+### Home Dashboard
+![Home Dashboard](screenshots/report.png)
+
+### Medicines Management
+![Medicines Management](screenshots/medicines.png)
+
+### Suppliers Management
+![Suppliers Management](screenshots/suppliers.png)
+
+### Sales Management
+![Sales Management](screenshots/sales.png)
+
+### Sales History
+![Sales History](screenshots/history.png)
+
 ## Building
 
 From an MSYS2/UCRT64 shell (or Git Bash) in this folder:
@@ -436,13 +453,4 @@ The following manual test cases were executed against the built
 | 29 | Run `dist/pharmacy.exe` standalone on clean folder | Launches with only system DLLs, no crash | Pass |
 
 ## Conclusion
-
-The Pharmacy Management System provides a complete, persistent,
-graphical pharmacy-management solution in C using IUP. Its tabbed
-interface keeps medicines, suppliers, sales, reporting and audit
-history organized and easy to use, while plain-text file storage
-keeps all data under the organization's control. The modular
-design — separate headers and source files per concern — made the
-application straightforward to extend and test, and the statically
-linked `dist/` build lets any Windows user run it without installing
-a compiler or additional libraries.
+In summary, our pharmacy management system provides an easy-to-use interface for managing medicines, suppliers, sales, and history, with color-coded alerts for low stock and expirations, reliable data handling using modular code, and a standalone Windows executable that runs without extra installations.
